@@ -17,10 +17,12 @@ It can classify normal and malicious network traffic with high accuracy, even on
 
 ## 🗄️ Dataset  
 
-- Dataset used: **[UNSW-NB15](https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/)**  
+- Dataset used: **[UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset)**  
 - Contains normal and malicious network traffic samples  
 - Includes features such as flow statistics, protocol, and attack categories  
 - Preprocessed and balanced for training the CNN  
+- **Alternative download (Kaggle):** [UNSW-NB15 on Kaggle](https://www.kaggle.com/datasets/dhoogla/unswnb15)
+
 
 ---
 
