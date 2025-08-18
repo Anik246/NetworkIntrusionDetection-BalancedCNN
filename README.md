@@ -1,7 +1,7 @@
 # 🛡️ Network Intrusion Detection - Balanced CNN  
 
 **NetworkIntrusionDetection-BalancedCNN** is a **deep learning-based system** designed to **detect network intrusions** using a **Balanced Convolutional Neural Network (CNN)**.  
-It can classify normal and malicious network traffic with high accuracy, even on imbalanced datasets.  
+It can classify normal and malicious network traffic with high accuracy, even on **imbalanced datasets**.  
 
 ---
 
@@ -12,6 +12,15 @@ It can classify normal and malicious network traffic with high accuracy, even on
 - 🏷️ Classifies multiple types of network attacks  
 - 📊 Provides accuracy, precision, recall, and F1-score metrics  
 - ⚡ Lightweight and efficient deep learning model  
+
+---
+
+## 🗄️ Dataset  
+
+- Dataset used: **[UNSW-NB15](https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/)**  
+- Contains normal and malicious network traffic samples  
+- Includes features such as flow statistics, protocol, and attack categories  
+- Preprocessed and balanced for training the CNN  
 
 ---
 
